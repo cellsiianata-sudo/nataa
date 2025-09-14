@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Nokos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+      color: #f5f5f5;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #111;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 0 10px #00ffee;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.4em;
+      color: #00ffee;
+      letter-spacing: 1px;
+    }
+
+    .menu-btn {
+      font-size: 1.8em;
+      cursor: pointer;
+      color: #00ffee;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: -250px;
+      width: 220px;
+      height: 100%;
+      background: #111;
+      padding-top: 60px;
+      transition: 0.4s;
+      box-shadow: 2px 0 12px rgba(0, 255, 238, 0.4);
+    }
+
+    nav a {
+      display: block;
+      padding: 15px;
+      text-decoration: none;
+      color: #f5f5f5;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #00ffee;
+      color: #111;
+    }
+
+    .show {
+      left: 0;
+    }
+
+    main {
+      padding: 20px;
+      animation: fadeIn 1s ease;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #00ffee;
+      text-shadow: 0 0 10px #00ffee;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: auto;
+      background: #1a1a1a;
+      box-shadow: 0 0 15px rgba(0, 255, 238, 0.3);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #333;
+    }
+
+    th {
+      background: #00ffee;
+      color: #111;
+      font-size: 1em;
+      letter-spacing: 1px;
+    }
+
+    tr:hover {
+      background: rgba(0, 255, 238, 0.1);
+      transition: 0.3s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 0.9em;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Daftar Nokos</h1>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  </header>
+
+  <nav id="sidebar">
+    <a href="#">🏠 Beranda</a>
+    <a href="#">📋 Daftar Nokos</a>
+    <a href="#">💳 Pembayaran</a>
+    <a href="#">📞 Kontak</a>
+  </nav>
+
+  <main>
+    <h2>List Jualan Nokos</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nomor</th>
+          <th>Negara</th>
+          <th>Harga</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>+1 234 567 8901</td><td>USA</td><td>Rp15.000</td><td>Tersedia</td></tr>
+        <tr><td>2</td><td>+44 7700 900123</td><td>UK</td><td>Rp20.000</td><td>Tersedia</td></tr>
+        <tr><td>3</td><td>+62 812 3456 7890</td><td>Indonesia</td><td>Rp10.000</td><td>Tersedia</td></tr>
+        <tr><td>4</td><td>+81 90 1234 5678</td><td>Jepang</td><td>Rp25.000</td><td>Tersedia</td></tr>
+        <tr><td>5</td><td>+49 1512 3456789</td><td>Jerman</td><td>Rp22.000</td><td>Terjual</td></tr>
+        <tr><td>6</td><td>+33 612 345 678</td><td>Prancis</td><td>Rp21.000</td><td>Tersedia</td></tr>
+        <tr><td>7</td><td>+91 98765 43210</td><td>India</td><td>Rp12.000</td><td>Tersedia</td></tr>
+        <tr><td>8</td><td>+61 412 345 678</td><td>Australia</td><td>Rp18.000</td><td>Tersedia</td></tr>
+        <tr><td>9</td><td>+82 10 1234 5678</td><td>Korea</td><td>Rp23.000</td><td>Tersedia</td></tr>
+        <tr><td>10</td><td>+86 131 2345 6789</td><td>Tiongkok</td><td>Rp17.000</td><td>Terjual</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    &copy; 2025 Daftar Nokos | Dibuat dengan ❤️ tema gelap bercahaya
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("show");
+    }
+  </script>
+</body>
+</html>
